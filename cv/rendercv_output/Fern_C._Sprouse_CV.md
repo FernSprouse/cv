@@ -1,8 +1,9 @@
 # Fern C. Sprouse's CV
 
+- Phone: +1 425 260 2368
 - Email: [fernsprouse@fernsforest.com](mailto:fernsprouse@fernsforest.com)
-- Location: Seattle, WA
 - GitHub: [FernSprouse](https://github.com/FernSprouse)
+- ORCID: [0009-0007-5739-2622](https://orcid.org/0009-0007-5739-2622)
 
 
 # Education
@@ -14,13 +15,33 @@ B.Sc. in Physics
 
 
 # Experience
-## **NVIDIA Research**, *Research Intern* -- Santa Clara, CA
+## **Bellevue College**, *Research & Instructional Assistant* -- Bellevue, WA
 
-May 2022 – Aug 2022
+Feb 2025 – present
 
-- Designed sparse attention mechanism reducing transformer memory footprint by 4.2x
 
-- Co-authored paper accepted at NeurIPS 2022 (spotlight presentation, top 5% of submissions)
+
+## **Central Washington University (CWU)**, *Research Assistant* -- Ellensburg, WA
+
+June 2022 – Feb 2025
+
+
+
+## **Central Washington University (CWU)**, *Math Tutor* -- Ellensburg, WA
+
+Sept 2022 – June 2024
+
+
+
+## **Central Washington University (CWU)**, *Physics Peer Tutor* -- Ellensburg, WA
+
+Sept 2022 – June 2024
+
+
+
+## **University of Wisconsin-Madison**, *REU Student* -- Madison, WI
+
+May 2023 – Aug 2023
 
 
 
@@ -54,8 +75,3 @@ Koray Kirimtay, Wenqiang Huang, Xiaohuan Sun, Liang Qiang, Dong V. Wang, **Fern 
 - CWU Symposium of Undergraduate Research and Creative Expression Post Award (2024)
 
 - Sigma Pi Sigma Honor Society (2023)
-
-# Skills
-**Languages:** Python, MATLAB
-
-**Research Areas:** Observational Astronomy, Computational Biophysics, Particle Simulations

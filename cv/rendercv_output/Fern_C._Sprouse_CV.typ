@@ -38,15 +38,15 @@
   typography-font-size-connections: 9pt,
   typography-font-size-section-titles: 1.2em,
   typography-small-caps-name: false,
-  typography-small-caps-headline: true,
+  typography-small-caps-headline: false,
   typography-small-caps-connections: false,
-  typography-small-caps-section-titles: true,
+  typography-small-caps-section-titles: false,
   typography-bold-name: true,
   typography-bold-headline: false,
   typography-bold-connections: false,
   typography-bold-section-titles: true,
   links-underline: false,
-  links-show-external-link-icon: false,
+  links-show-external-link-icon: true,
   header-alignment: center,
   header-photo-width: 3.5cm,
   header-space-below-name: 0.3cm,
@@ -91,8 +91,8 @@
   #headline([she \/ her \/ hers])
 
 #connections(
-  [#connection-with-icon("location-dot")[Seattle, WA]],
   [#link("mailto:fernsprouse@fernsforest.com", icon: false, if-underline: false, if-color: false)[#connection-with-icon("envelope")[fernsprouse\@fernsforest.com]]],
+  [#link("tel:+1-425-260-2368", icon: false, if-underline: false, if-color: false)[#connection-with-icon("phone")[(425) 260-2368]]],
   [#link("https://github.com/FernSprouse", icon: false, if-underline: false, if-color: false)[#connection-with-icon("github")[FernSprouse]]],
   [#link("https://orcid.org/0009-0007-5739-2622", icon: false, if-underline: false, if-color: false)[#connection-with-icon("orcid")[0009-0007-5739-2622]]],
 )
@@ -117,15 +117,55 @@
 
 #regular-entry(
   [
-    #strong[NVIDIA Research], #emph[Research Intern] -- Santa Clara, CA
-
-    - Designed sparse attention mechanism reducing transformer memory footprint by 4.2x
-
-    - Co-authored paper accepted at NeurIPS 2022 (spotlight presentation, top 5\% of submissions)
+    #strong[Bellevue College], #emph[Research & Instructional Assistant] -- Bellevue, WA
 
   ],
   [
-    May 2022 – Aug 2022
+    Feb 2025 – present
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Central Washington University (CWU)], #emph[Research Assistant] -- Ellensburg, WA
+
+  ],
+  [
+    June 2022 – Feb 2025
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Central Washington University (CWU)], #emph[Math Tutor] -- Ellensburg, WA
+
+  ],
+  [
+    Sept 2022 – June 2024
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Central Washington University (CWU)], #emph[Physics Peer Tutor] -- Ellensburg, WA
+
+  ],
+  [
+    Sept 2022 – June 2024
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[University of Wisconsin-Madison], #emph[REU Student] -- Madison, WI
+
+  ],
+  [
+    May 2023 – Aug 2023
 
   ],
 )
@@ -173,9 +213,3 @@
 - CWU Symposium of Undergraduate Research and Creative Expression Post Award (2024)
 
 - Sigma Pi Sigma Honor Society (2023)
-
-== Skills
-
-#strong[Languages:] Python, MATLAB
-
-#strong[Research Areas:] Observational Astronomy, Computational Biophysics, Particle Simulations

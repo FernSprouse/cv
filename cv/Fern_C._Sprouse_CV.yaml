@@ -4,18 +4,15 @@
 cv:
   name: Fern C. Sprouse
   headline: she / her / hers
-  location: Seattle, WA
+  # location: Seattle, WA
   email: fernsprouse@fernsforest.com
-  photo:
-  phone:
+  phone: +1-425-260-2368
   website:
   social_networks:
     - network: GitHub
       username: FernSprouse
-  custom_connections:
-    - fontawesome_icon: orcid
-      url: https://orcid.org/0009-0007-5739-2622
-      placeholder: 0009-0007-5739-2622
+    - network: ORCID
+      username: 0009-0007-5739-2622
   sections:
     education:
       - institution: Central Washington University (CWU)
@@ -28,18 +25,46 @@ cv:
         summary:
         highlights: []
     experience:
-      - company: NVIDIA Research
-        position: Research Intern
+      - company: Bellevue College
+        position: Research & Instructional Assistant
         date:
-        start_date: 2022-05
-        end_date: 2022-08
-        location: Santa Clara, CA
+        start_date: 2025-02
+        end_date: present
+        location: Bellevue, WA
         summary:
-        highlights:
-          - Designed sparse attention mechanism reducing transformer memory
-            footprint by 4.2x
-          - Co-authored paper accepted at NeurIPS 2022 (spotlight presentation,
-            top 5% of submissions)
+        highlights: []
+      - company: Central Washington University (CWU)
+        position: Research Assistant
+        date:
+        start_date: 2022-06
+        end_date: 2025-02
+        location: Ellensburg, WA
+        summary:
+        highlights: []
+      - company: Central Washington University (CWU)
+        position: Math Tutor
+        date:
+        start_date: 2022-09
+        end_date: 2024-06
+        location: Ellensburg, WA
+        summary:
+        highlights: []
+      - company: Central Washington University (CWU)
+        position: Physics Peer Tutor
+        date:
+        start_date: 2022-09
+        end_date: 2024-06
+        location: Ellensburg, WA
+        summary:
+        highlights: []
+      - company: University of Wisconsin-Madison
+        position: REU Student
+        date:
+        start_date: 2023-05
+        end_date: 2023-08
+        location: Madison, WI
+        summary:
+        highlights: []
     projects:
       - name: '[FlashInfer](https://github.com/)'
         date:
@@ -72,11 +97,6 @@ cv:
       - bullet: CWU Symposium of Undergraduate Research and Creative Expression Post
           Award (2024)
       - bullet: Sigma Pi Sigma Honor Society (2023)
-    skills:
-      - label: Languages
-        details: Python, MATLAB
-      - label: Research Areas
-        details: Observational Astronomy, Computational Biophysics, Particle Simulations
 
 
 ### --- Design --- ###
@@ -117,9 +137,9 @@ design:
       section_titles: 1.2em
     small_caps:
       name: false
-      headline: true
+      headline: false
       connections: false
-      section_titles: true
+      section_titles: false
     bold:
       name: true
       headline: false
@@ -127,7 +147,7 @@ design:
       section_titles: true
   links:
     underline: false
-    show_external_link_icon: false
+    show_external_link_icon: true
   header:
     alignment: center
     photo_width: 3.5cm
@@ -251,10 +271,10 @@ locale:
 settings:
   current_date: today
   render_command:
-    pdf_path: Fern_C._Sprouse_CV.pdf
     dont_generate_markdown: false
     dont_generate_html: false
     dont_generate_typst: false
     dont_generate_pdf: false
     dont_generate_png: true
+    output_folder: rendercv_output
   bold_keywords: []

@@ -1,0 +1,10 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "due-date": "date",
+    "submitted": "date",
+    "rank": "number"
+  }
+}

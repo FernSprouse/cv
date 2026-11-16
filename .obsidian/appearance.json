@@ -1,0 +1,10 @@
+{
+  "showRibbon": false,
+  "accentColor": "#ff00ff",
+  "cssTheme": "Catppuccin",
+  "interfaceFontFamily": "Atkinson Hyperlegible Next",
+  "textFontFamily": "Atkinson Hyperlegible Next",
+  "monospaceFontFamily": "Maple Mono",
+  "translucency": false,
+  "nativeMenus": true
+}

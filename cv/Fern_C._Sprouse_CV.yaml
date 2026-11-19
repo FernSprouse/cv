@@ -4,78 +4,92 @@
 cv:
   name: Fern C. Sprouse
   headline: she / her / hers
-  # location: Seattle, WA
   email: fernsprouse@fernsforest.com
   phone: +1-425-260-2368
-  website:
   social_networks:
     - network: GitHub
       username: FernSprouse
     - network: ORCID
       username: 0009-0007-5739-2622
+
   sections:
     education:
       - institution: Central Washington University (CWU)
         area: Physics
-        degree: B.Sc.
-        date:
+        degree: BS
         start_date: 2020-09
         end_date: 2024-06
         location: Ellensburg, WA
-        summary:
-        highlights: []
+        highlights:
+          - Graduated Magna Cum Laude with a minor in Mathematics
+          - Developed and taught curriculum for undergraduate observational astronomy
+          - Served as President, Vice President, and Secretary of the Society of Physics Students and Astronomy Clubs
+          - Regularly volunteered and organized outreach events for the Pysics Department and clubs
+
     experience:
       - company: Bellevue College
         position: Research & Instructional Assistant
-        date:
         start_date: 2025-02
         end_date: present
         location: Bellevue, WA
-        summary:
-        highlights: []
+        highlights:
+          - Regularly organized and prepare lab equipment for classroom use
+          - Repaired equipment when possible and requisition to maintain inventory
+          - Worked with student research groups for special equipment requests
+          - Served on hiring committees for related positions
+
       - company: Central Washington University (CWU)
-        position: Research Assistant
-        date:
+        position: NSF Research Assistant
         start_date: 2022-06
         end_date: 2025-02
         location: Ellensburg, WA
-        summary:
-        highlights: []
+        highlights:
+          - Contributed to the CWU Computational Biophysics Lab, see Publications and Projects
+          - Met regularly in research groups to discuss progress and needs
+          - Published papers and presented at conferences
+
       - company: Central Washington University (CWU)
-        position: Math Tutor
-        date:
-        start_date: 2022-09
+        position: Physics Learning Assistant
+        start_date: 2023-09
         end_date: 2024-06
         location: Ellensburg, WA
-        summary:
-        highlights: []
-      - company: Central Washington University (CWU)
-        position: Physics Peer Tutor
-        date:
-        start_date: 2022-09
-        end_date: 2024-06
-        location: Ellensburg, WA
-        summary:
-        highlights: []
+        highlights: 
+          - Studied Physics pedagogy in undergraduate lab courses
+          - Assisted with lab exercises in the classroom
+          - Provided timely feedback on student work and office hours for individual help
+
       - company: University of Wisconsin-Madison
         position: REU Student
-        date:
         start_date: 2023-05
         end_date: 2023-08
         location: Madison, WI
-        summary:
-        highlights: []
-    projects:
-      - name: '[FlashInfer](https://github.com/)'
-        date:
-        start_date: 2023-01
-        end_date: present
-        location:
-        summary: Open-source library for high-performance LLM inference kernels
         highlights:
-          - Achieved 2.8x speedup over baseline attention implementations on
-            A100 GPUs
-          - Adopted by 3 major AI labs, 8,500+ GitHub stars, 200+ contributors
+          - Worked within a large research group and regularly presented project updates
+          - Recieved regular mentoring from peers and research advisors
+          - Presented results at conferences including the American Astronomical Society
+
+      - company: Central Washington University (CWU)
+        position: Math Tutor & Lead Math Tutor
+        start_date: 2022-09
+        end_date: 2024-06
+        location: Ellensburg, WA
+        highlights:
+          - Provided peers with individualized drop-in tutoring up to Differential Equations
+          - Served as Lead Math Tutor for final year organizing meetings and trainings
+          - Worked on hiring committees for student tutors
+          - Regularly visited math clssrooms to advertise tutoring services
+          - Analyzed tutoring effectiveness with tutoring center data
+
+      - company: Central Washington University (CWU)
+        position: Physics Peer Tutor
+        start_date: 2022-09
+        end_date: 2024-06
+        location: Ellensburg, WA
+        highlights:
+          - Provided peers with individualided drop-in tutoring from intro to quantum
+          - Created structured study sessions for major exams in introductory courses
+          - Coordinated with tutors and instructors to schedule time and space for tutoring hours
+
     publications:
       - title: Tau and MAP6 establish labile and stable domains on microtubules
         authors:
@@ -84,19 +98,50 @@ cv:
           - Xiaohuan Sun
           - Liang Qiang
           - Dong V. Wang
-          - "**Fern C. Sprouse**"
+          - '**Fern C. Sprouse**'
           - Erin M. Craig
           - Peter W. Baas
-        summary:
-        doi: "10.1016/j.isci.2025.111785 "
+        doi: 10.1016/j.isci.2025.111785
         url: https://doi.org/10.1016/j.isci.2025.111785
         journal: iScience
         date: 2025-03
+
+    projects:
+      - name: Axonal Microtubules
+        start_date: 2022-06
+        end_date: present
+        highlights:
+          - Developed Monte Carlo simulations of particles in high-Reynolds environments
+          - Efficiently utilized remote computing resources with multiprocessing 
+          - Analyzed large data files in Python with Pandas and Numpy
+          - Presented ongoing results at conferences including the Biophysical Society
+          - Currently finalizing results for publication
+
+      - name: The Highest Energy Astrophysical Muon-Neutrino in IceCube
+        start_date: 2023-05
+        end_date: 2023-08
+        highlights:
+          - Utilized Monte Carlo simulations and limited observational evidence to contstruct a statistical model for a particular Muon's starting energy
+
+      - name: Automated observation of eclipsing binary stars for sensitiity characterization of the CWU 0.6-meter research telescope
+        start_date: 2023-04
+        end_date: 2023-06
+        highlights:
+          - Developed software to automate telescope operations given a list of targets and telescope safety parameters
+          - Analyzed light curves to determine the limit of telescopes magnitude sensitivity
+          - Presented results at conferences via posters and oral presentations
+
+      - name: Development of an Echelle spectrograph for the CWU 0.6-meter research telescope
+        start_date: 2023-01
+        end_date: 2023-06
+        highlights:
+          - Developed data analysis pipelines with international collaborators
+          - Presented project updates at conferences including AAS
+
     selected_honors:
       - bullet: CWU College of the Sciences Physics Student of the Year (2024)
-      - bullet: CWU Symposium of Undergraduate Research and Creative Expression Post
-          Award (2024)
-      - bullet: Sigma Pi Sigma Honor Society (2023)
+      - bullet: CWU Symposium of Undergraduate Research and Creative Expression (SOURCE) Poster Award (2024)
+      - bullet: Sigma Pi Sigma Honor Society induction at CWU (2023)
 
 
 ### --- Design --- ###
@@ -123,12 +168,7 @@ design:
     line_spacing: 0.6em
     alignment: left
     date_and_location_column_alignment: right
-    font_family:
-      body: Atkinson Hyperlegible Next
-      name: Atkinson Hyperlegible Next
-      headline: Atkinson Hyperlegible Next
-      connections: Atkinson Hyperlegible Next
-      section_titles: Atkinson Hyperlegible Next
+    font_family: Atkinson Hyperlegible Next
     font_size:
       body: 10pt
       name: 26pt
@@ -226,55 +266,3 @@ design:
         AUTHORS
         URL (JOURNAL)
       date_and_location_column: DATE
-
-
-### --- Locale --- ###
-locale:
-  language: english
-  last_updated: Last updated in
-  month: month
-  months: months
-  year: year
-  years: years
-  present: present
-  phrases:
-    degree_with_area: DEGREE in AREA
-  month_abbreviations:
-    - Jan
-    - Feb
-    - Mar
-    - Apr
-    - May
-    - June
-    - July
-    - Aug
-    - Sept
-    - Oct
-    - Nov
-    - Dec
-  month_names:
-    - January
-    - February
-    - March
-    - April
-    - May
-    - June
-    - July
-    - August
-    - September
-    - October
-    - November
-    - December
-
-
-### --- Settings --- ###
-settings:
-  current_date: today
-  render_command:
-    dont_generate_markdown: false
-    dont_generate_html: false
-    dont_generate_typst: false
-    dont_generate_pdf: false
-    dont_generate_png: true
-    output_folder: rendercv_output
-  bold_keywords: []

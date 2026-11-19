@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 11,
-    day: 2,
+    day: 19,
   ),
 )
 
@@ -104,7 +104,15 @@
   [
     #strong[Central Washington University (CWU)] -- Ellensburg, WA
 
-    B.Sc. in Physics
+    BS in Physics
+
+    - Graduated Magna Cum Laude with a minor in Mathematics
+
+    - Developed and taught curriculum for undergraduate observational astronomy
+
+    - Served as President, Vice President, and Secretary of the Society of Physics Students and Astronomy Clubs
+
+    - Regularly volunteered and organized outreach events for the Pysics Department and clubs
 
   ],
   [
@@ -119,6 +127,14 @@
   [
     #strong[Bellevue College], #emph[Research & Instructional Assistant] -- Bellevue, WA
 
+    - Regularly organized and prepare lab equipment for classroom use
+
+    - Repaired equipment when possible and requisition to maintain inventory
+
+    - Worked with student research groups for special equipment requests
+
+    - Served on hiring committees for related positions
+
   ],
   [
     Feb 2025 – present
@@ -128,7 +144,13 @@
 
 #regular-entry(
   [
-    #strong[Central Washington University (CWU)], #emph[Research Assistant] -- Ellensburg, WA
+    #strong[Central Washington University (CWU)], #emph[NSF Research Assistant] -- Ellensburg, WA
+
+    - Contributed to the CWU Computational Biophysics Lab, see Publications and Projects
+
+    - Met regularly in research groups to discuss progress and needs
+
+    - Published papers and presented at conferences
 
   ],
   [
@@ -139,7 +161,51 @@
 
 #regular-entry(
   [
-    #strong[Central Washington University (CWU)], #emph[Math Tutor] -- Ellensburg, WA
+    #strong[Central Washington University (CWU)], #emph[Physics Learning Assistant] -- Ellensburg, WA
+
+    - Studied Physics pedagogy in undergraduate lab courses
+
+    - Assisted with lab exercises in the classroom
+
+    - Provided timely feedback on student work and office hours for individual help
+
+  ],
+  [
+    Sept 2023 – June 2024
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[University of Wisconsin-Madison], #emph[REU Student] -- Madison, WI
+
+    - Worked within a large research group and regularly presented project updates
+
+    - Recieved regular mentoring from peers and research advisors
+
+    - Presented results at conferences including the American Astronomical Society
+
+  ],
+  [
+    May 2023 – Aug 2023
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Central Washington University (CWU)], #emph[Math Tutor & Lead Math Tutor] -- Ellensburg, WA
+
+    - Provided peers with individualized drop-in tutoring up to Differential Equations
+
+    - Served as Lead Math Tutor for final year organizing meetings and trainings
+
+    - Worked on hiring committees for student tutors
+
+    - Regularly visited math clssrooms to advertise tutoring services
+
+    - Analyzed tutoring effectiveness with tutoring center data
 
   ],
   [
@@ -152,39 +218,15 @@
   [
     #strong[Central Washington University (CWU)], #emph[Physics Peer Tutor] -- Ellensburg, WA
 
+    - Provided peers with individualided drop-in tutoring from intro to quantum
+
+    - Created structured study sessions for major exams in introductory courses
+
+    - Coordinated with tutors and instructors to schedule time and space for tutoring hours
+
   ],
   [
     Sept 2022 – June 2024
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[University of Wisconsin-Madison], #emph[REU Student] -- Madison, WI
-
-  ],
-  [
-    May 2023 – Aug 2023
-
-  ],
-)
-
-== Projects
-
-#regular-entry(
-  [
-    #strong[#link("https://github.com/")[FlashInfer]]
-
-    #summary[Open-source library for high-performance LLM inference kernels]
-
-    - Achieved 2.8x speedup over baseline attention implementations on A100 GPUs
-
-    - Adopted by 3 major AI labs, 8,500+ GitHub stars, 200+ contributors
-
-  ],
-  [
-    Jan 2023 – present
 
   ],
 )
@@ -197,7 +239,7 @@
 
     Koray Kirimtay, Wenqiang Huang, Xiaohuan Sun, Liang Qiang, Dong V. Wang, #strong[Fern C. Sprouse], Erin M. Craig, Peter W. Baas
 
-    #link("https://doi.org/10.1016/j.isci.2025.111785")[10.1016\/j.isci.2025.111785 ] (iScience)
+    #link("https://doi.org/10.1016/j.isci.2025.111785")[10.1016\/j.isci.2025.111785] (iScience)
 
   ],
   [
@@ -206,10 +248,78 @@
   ],
 )
 
+== Projects
+
+#regular-entry(
+  [
+    #strong[Axonal Microtubules]
+
+    - Developed Monte Carlo simulations of particles in high-Reynolds environments
+
+    - Efficiently utilized remote computing resources with multiprocessing
+
+    - Analyzed large data files in Python with Pandas and Numpy
+
+    - Presented ongoing results at conferences including the Biophysical Society
+
+    - Currently finalizing results for publication
+
+  ],
+  [
+    June 2022 – present
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[The Highest Energy Astrophysical Muon-Neutrino in IceCube]
+
+    - Utilized Monte Carlo simulations and limited observational evidence to contstruct a statistical model for a particular Muon's starting energy
+
+  ],
+  [
+    May 2023 – Aug 2023
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Automated observation of eclipsing binary stars for sensitiity characterization of the CWU 0.6-meter research telescope]
+
+    - Developed software to automate telescope operations given a list of targets and telescope safety parameters
+
+    - Analyzed light curves to determine the limit of telescopes magnitude sensitivity
+
+    - Presented results at conferences via posters and oral presentations
+
+  ],
+  [
+    Apr 2023 – June 2023
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Development of an Echelle spectrograph for the CWU 0.6-meter research telescope]
+
+    - Developed data analysis pipelines with international collaborators
+
+    - Presented project updates at conferences including AAS
+
+  ],
+  [
+    Jan 2023 – June 2023
+
+  ],
+)
+
 == Selected Honors
 
 - CWU College of the Sciences Physics Student of the Year (2024)
 
-- CWU Symposium of Undergraduate Research and Creative Expression Post Award (2024)
+- CWU Symposium of Undergraduate Research and Creative Expression (SOURCE) Poster Award (2024)
 
-- Sigma Pi Sigma Honor Society (2023)
+- Sigma Pi Sigma Honor Society induction at CWU (2023)

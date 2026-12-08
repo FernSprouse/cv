@@ -16,14 +16,16 @@ BS in Physics
 
 - Developed and taught curriculum for undergraduate observational astronomy
 
-- Served as President, Vice President, and Secretary of the Society of Physics Students and Astronomy Clubs
+- Served as president of the Astronomy Club
 
-- Regularly volunteered and organized outreach events for the Pysics Department and clubs
+- Served as secretary of the Society of Physics Students local chapter
+
+- Regularly organized volunteer events for the Pysics Department and clubs
 
 
 
 # Experience
-## **Bellevue College**, *Research & Instructional Assistant* -- Bellevue, WA
+## **Bellevue College**, *Physics Lab Technician* -- Bellevue, WA
 
 Feb 2025 – present
 
@@ -81,7 +83,7 @@ Sept 2022 – June 2024
 
 - Served as Lead Math Tutor for final year organizing meetings and trainings
 
-- Worked on hiring committees for student tutors
+- Served on hiring committees and conducted interviews
 
 - Regularly visited math clssrooms to advertise tutoring services
 
@@ -112,7 +114,7 @@ Koray Kirimtay, Wenqiang Huang, Xiaohuan Sun, Liang Qiang, Dong V. Wang, **Fern 
 
 
 
-# Projects
+# Undergraduate Research Projects
 ## **Axonal Microtubules**
 
 June 2022 – present
@@ -121,7 +123,7 @@ June 2022 – present
 
 - Efficiently utilized remote computing resources with multiprocessing
 
-- Analyzed large data files in Python with Pandas and Numpy
+- Analyzed large data files in Python with Pandas and NumPy
 
 - Presented ongoing results at conferences including the Biophysical Society
 
@@ -165,3 +167,6 @@ Jan 2023 – June 2023
 - CWU Symposium of Undergraduate Research and Creative Expression (SOURCE) Poster Award (2024)
 
 - Sigma Pi Sigma Honor Society induction at CWU (2023)
+
+# Skills
+**Software & Packages:** Python, MATLAB, LaTeX, Pandas, NumPy, SciPy, Matplotlib

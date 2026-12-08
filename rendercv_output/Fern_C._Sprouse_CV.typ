@@ -6,7 +6,7 @@
   name: "Fern C. Sprouse",
   title: "Fern C. Sprouse - CV",
   footer: context { [#emph[Fern C. Sprouse -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Nov 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -17,13 +17,13 @@
   page-show-footer: true,
   page-show-top-note: false,
   colors-body: rgb(0, 0, 0),
-  colors-name: rgb(0, 100, 90),
-  colors-headline: rgb(0, 80, 72),
-  colors-connections: rgb(0, 80, 72),
-  colors-section-titles: rgb(0, 100, 90),
-  colors-links: rgb(0, 100, 90),
-  colors-footer: rgb(100, 140, 135),
-  colors-top-note: rgb(100, 140, 135),
+  colors-name: rgb(99, 0, 82),
+  colors-headline: rgb(127, 0, 123),
+  colors-connections: rgb(127, 0, 123),
+  colors-section-titles: rgb(99, 0, 82),
+  colors-links: rgb(99, 0, 82),
+  colors-footer: rgb(255, 95, 252),
+  colors-top-note: rgb(255, 95, 252),
   typography-line-spacing: 0.6em,
   typography-alignment: "left",
   typography-date-and-location-column-alignment: right,
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 19,
+    month: 12,
+    day: 8,
   ),
 )
 
@@ -110,9 +110,11 @@
 
     - Developed and taught curriculum for undergraduate observational astronomy
 
-    - Served as President, Vice President, and Secretary of the Society of Physics Students and Astronomy Clubs
+    - Served as president of the Astronomy Club
 
-    - Regularly volunteered and organized outreach events for the Pysics Department and clubs
+    - Served as secretary of the Society of Physics Students local chapter
+
+    - Regularly organized volunteer events for the Pysics Department and clubs
 
   ],
   [
@@ -125,7 +127,7 @@
 
 #regular-entry(
   [
-    #strong[Bellevue College], #emph[Research & Instructional Assistant] -- Bellevue, WA
+    #strong[Bellevue College], #emph[Physics Lab Technician] -- Bellevue, WA
 
     - Regularly organized and prepare lab equipment for classroom use
 
@@ -201,7 +203,7 @@
 
     - Served as Lead Math Tutor for final year organizing meetings and trainings
 
-    - Worked on hiring committees for student tutors
+    - Served on hiring committees and conducted interviews
 
     - Regularly visited math clssrooms to advertise tutoring services
 
@@ -248,7 +250,7 @@
   ],
 )
 
-== Projects
+== Undergraduate Research Projects
 
 #regular-entry(
   [
@@ -258,7 +260,7 @@
 
     - Efficiently utilized remote computing resources with multiprocessing
 
-    - Analyzed large data files in Python with Pandas and Numpy
+    - Analyzed large data files in Python with Pandas and NumPy
 
     - Presented ongoing results at conferences including the Biophysical Society
 
@@ -323,3 +325,7 @@
 - CWU Symposium of Undergraduate Research and Creative Expression (SOURCE) Poster Award (2024)
 
 - Sigma Pi Sigma Honor Society induction at CWU (2023)
+
+== Skills
+
+#strong[Software & Packages:] Python, MATLAB, LaTeX, Pandas, NumPy, SciPy, Matplotlib
